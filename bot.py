@@ -1,3 +1,4 @@
+print("BOT STARTING...")
 import os, re, hmac, time, hashlib, sqlite3, logging
 from datetime import datetime, timezone
 from pathlib import Path
